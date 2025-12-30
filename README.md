@@ -18,6 +18,8 @@ Classes:
 
 ```
 
+![alt text](data/skin_ontology_graph.png)
+
 
 ### Dependencies
 ##### Ontology
