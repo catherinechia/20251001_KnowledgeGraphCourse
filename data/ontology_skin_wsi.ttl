@@ -1,0 +1,14 @@
+@prefix bridge: <http://example.org/onto_skin_wsi#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skin: <http://example.org/onto_skin#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+bridge: a owl:Ontology ;
+    owl:imports skin: .
+
+bridge:hasAnnotationClass a owl:ObjectProperty ;
+    rdfs:label "has annotation class"^^xsd:string ;
+    rdfs:comment "Links a patch annotation to a SNOMED CT concept from the skin ontology, enabling pathology diagnoses to be associated with image patches."^^xsd:string ;
+    rdfs:range skin:snomed_ct_concept .
+
