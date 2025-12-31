@@ -150,6 +150,8 @@ g_wsi.add((WSI.Encoder, RDFS.subClassOf, WSI.Patch))
 g_wsi.serialize(destination=output_onto_wsi_ttl, format='turtle')
 print(f"WSI ontology written to {output_onto_wsi_ttl}")
 
+# Visualization of WSI graph
+visualize(g_wsi, output_path=os.path.join(dir_out, "ontology_wsi_graph.png"))
 
 ##############################################
 # Create ontology_skin_wsi.ttl - Bridge skin and WSI ontologies via imports

@@ -20,6 +20,7 @@ Classes:
 
 ![alt text](data/skin_ontology_graph.png)
 ![alt text](data/skin_ontology_graph_networkx.png)
+![alt text](data/ontology_wsi_graph.png)
 
 
 ### Dependencies
