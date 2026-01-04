@@ -4,7 +4,7 @@ Personal hackathon - skin knowledge graph with one example application
 
 ## Description
 
-This repository stores and showcases a knowledge graph of skin H&E images, and its application in patch segmentation using self-supervised clustering methods. 
+This repository stores and showcases a knowledge graph of skin H&E images, and its application in patch segmentation (classification) using self-supervised clustering methods. Goal: tissue substructure segmentation. METHODS. Data: H&E whole slide images, resolution (5x or 4mpp), patch size 224, overlap 0, features UNI (1024 vector length) and Virchow2 (2560). Annotation: 10x slide annotations. Clustering: incremental clustering with pseudo-label. Analysis: qualitative inspection of skin tissues in 3 layers: epidermis, dermis and subcutaneous.
 
 ## Scope and purpose of the ontology
 1. Domain: computational pathology ontology for patch segmentation
@@ -112,3 +112,13 @@ skin:* (all classes from snomed_ct_codes.csv)
 This project is licensed under the [NAME HERE] License - see the LICENSE.md file for details
 
 ## Acknowledgments
+
+
+## TODO 20260104:
+* ~~Study design~~
+* ~~Subset SNOMED CT concepts~~
+* ~~Overhaul ontologies~~
+* ~~Visualize ontologies~~
+* SPARQL on Dummy data
+* Extract WSI data --> data_wsi.ttl and config_directories.yaml
+* Extract Patch data --> data_patch.ttl and config_directories.yaml
