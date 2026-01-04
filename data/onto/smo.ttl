@@ -1,0 +1,906 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skin: <https://catherinechia.github.io/skinKG/skin#> .
+@prefix snomed: <http://purl.bioontology.org/ontology/SNOMEDCT/> .
+@prefix upper: <https://catherinechia.github.io/skinKG/upper#> .
+
+skin:Acanthosis a owl:Class ;
+    rdfs:label "Acanthosis" ;
+    rdfs:comment "SNOMED CT: growth alteration" ;
+    rdfs:subClassOf skin:Hyperplasia,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:23620008 ;
+    skin:hasSnomedCtCode "23620008" .
+
+skin:ActinicKeratosis a owl:Class ;
+    rdfs:label "Actinic keratosis" ;
+    rdfs:comment "SNOMED CT: growth alteration" ;
+    rdfs:subClassOf skin:Hyperkeratosis,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:856006 ;
+    skin:hasSnomedCtCode "856006" .
+
+skin:AdenoidSquamousCellCarcinoma a owl:Class ;
+    rdfs:label "Adenoid squamous cell carcinoma" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:85956000 ;
+    skin:hasSnomedCtCode "85956000" .
+
+skin:AdenosquamousCarcinoma a owl:Class ;
+    rdfs:label "Adenosquamous carcinoma " ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:MalignantSquamousCellNeoplasm,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:59367005 ;
+    skin:hasSnomedCtCode "59367005" .
+
+skin:AirBubble a owl:Class ;
+    rdfs:label "Air bubble" ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:Air,
+        upper:Stain ;
+    owl:equivalentClass snomed:56117007 ;
+    skin:hasSnomedCtCode "56117007" .
+
+skin:Artifact a owl:Class ;
+    rdfs:label "Artifact " ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:HistopathologyFinding,
+        upper:Stain ;
+    owl:equivalentClass snomed:47973001 ;
+    skin:hasSnomedCtCode "47973001" .
+
+skin:BasalCellCarcinoma a owl:Class ;
+    rdfs:label "Basal cell carcinoma" ;
+    rdfs:comment "SNOMED CT: bcc" ;
+    rdfs:subClassOf skin:MalignantBasalCellTumor,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:1338007 ;
+    skin:hasSnomedCtCode "1338007" .
+
+skin:BasaloidSquamousCellCarcinoma a owl:Class ;
+    rdfs:label "Basaloid squamous cell carcinoma" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:128634009 ;
+    skin:hasSnomedCtCode "128634009" .
+
+skin:BloodVesselStructureOfSkin a owl:Class ;
+    rdfs:label "Blood vessel structure of skin " ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:SkinPart,
+        upper:Tissue ;
+    owl:equivalentClass snomed:397018003 ;
+    skin:hasSnomedCtCode "397018003" .
+
+skin:Dermatofibroma a owl:Class ;
+    rdfs:label "Dermatofibroma" ;
+    rdfs:comment "SNOMED CT: neoplasm benign" ;
+    rdfs:subClassOf skin:BenignFibrohistiocyticNeoplasm,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:1162532000 ;
+    skin:hasSnomedCtCode "1162532000" .
+
+skin:DermisStructure a owl:Class ;
+    rdfs:label "Dermis structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:SkinPart,
+        upper:Tissue ;
+    owl:equivalentClass snomed:53534000 ;
+    skin:hasSnomedCtCode "53534000" .
+
+skin:DysplasticNevus a owl:Class ;
+    rdfs:label "Dysplastic nevus" ;
+    rdfs:comment "SNOMED CT: melanoma" ;
+    rdfs:subClassOf skin:PigmentedNevus,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:61814002 ;
+    skin:hasSnomedCtCode "61814002" .
+
+skin:EntireSkin a owl:Class ;
+    rdfs:label "Entire skin" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:SkinStructure,
+        upper:Tissue ;
+    owl:equivalentClass snomed:181469002 ;
+    skin:hasSnomedCtCode "181469002" .
+
+skin:EpidermisStructure a owl:Class ;
+    rdfs:label "Epidermis structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:SkinPart,
+        upper:Tissue ;
+    owl:equivalentClass snomed:55988001 ;
+    skin:hasSnomedCtCode "55988001" .
+
+skin:FibrinBody a owl:Class ;
+    rdfs:label "Fibrin body" ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:LooseBody,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:45619005 ;
+    skin:hasSnomedCtCode "45619005" .
+
+skin:Fibrosis a owl:Class ;
+    rdfs:label "Fibrosis" ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#FibrosisAnd/orRepairAbnormality>,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:112674009 ;
+    skin:hasSnomedCtCode "112674009" .
+
+skin:FollicularHyperkeratosis a owl:Class ;
+    rdfs:label "Follicular hyperkeratosis" ;
+    rdfs:comment "SNOMED CT: growth alteration" ;
+    rdfs:subClassOf skin:Hyperkeratosis,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:81845009 ;
+    skin:hasSnomedCtCode "81845009" .
+
+skin:Granuloma a owl:Class ;
+    rdfs:label "Granuloma" ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:GranulomatousLesion,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:45647009 ;
+    skin:hasSnomedCtCode "45647009" .
+
+skin:HairFollicleStructure a owl:Class ;
+    rdfs:label "Hair follicle structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:Hair-bearingSkinStructure,
+        upper:Tissue ;
+    owl:equivalentClass snomed:67290009 ;
+    skin:hasSnomedCtCode "67290009" .
+
+skin:HumanPapillomavirusNegativeSquamousCellCarcinoma a owl:Class ;
+    rdfs:label "Human papillomavirus negative squamous cell carcinoma" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:783213006 ;
+    skin:hasSnomedCtCode "783213006" .
+
+skin:HumanPapillomavirusPositiveSquamousCellCarcinoma a owl:Class ;
+    rdfs:label "Human papillomavirus positive squamous cell carcinoma " ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:783212001 ;
+    skin:hasSnomedCtCode "783212001" .
+
+skin:InflammatoryDermatosis a owl:Class ;
+    rdfs:label "Inflammatory dermatosis" ;
+    rdfs:comment "SNOMED CT: disorder" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#InflammationOfSkinAnd/orSubcutaneousTissue>,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:703938007 ;
+    skin:hasSnomedCtCode "703938007" .
+
+skin:InflammatoryEdema a owl:Class ;
+    rdfs:label "Inflammatory edema" ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:InflammatoryMorphology,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:103619005 ;
+    skin:hasSnomedCtCode "103619005" .
+
+skin:IntradermalNevus a owl:Class ;
+    rdfs:label "Intradermal nevus" ;
+    rdfs:comment "SNOMED CT: melanoma" ;
+    rdfs:subClassOf skin:PigmentedNevus,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:112681002 ;
+    skin:hasSnomedCtCode "112681002" .
+
+skin:LentigoMalignaMelanoma a owl:Class ;
+    rdfs:label "Lentigo maligna melanoma" ;
+    rdfs:comment "SNOMED CT: melanoma" ;
+    rdfs:subClassOf skin:MalignantMelanoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:44474009 ;
+    skin:hasSnomedCtCode "44474009" .
+
+skin:LymphoepithelialCarcinoma a owl:Class ;
+    rdfs:label "Lymphoepithelial carcinoma" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:7300000 ;
+    skin:hasSnomedCtCode "7300000" .
+
+skin:MalignantKeratoacanthoma a owl:Class ;
+    rdfs:label "Malignant keratoacanthoma" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#SquamousCellCarcinoma,Keratinizing>,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:1187092008 ;
+    skin:hasSnomedCtCode "1187092008" .
+
+<https://catherinechia.github.io/skinKG/skin#MalignantMelanoma inSitu> a owl:Class ;
+    rdfs:label "Malignant melanoma in situ" ;
+    rdfs:comment "SNOMED CT: melanoma" ;
+    rdfs:subClassOf skin:InSituMelanocyticMorphology,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:77986002 ;
+    skin:hasSnomedCtCode "77986002" .
+
+skin:MetaplasticSquamousCellCarcinoma a owl:Class ;
+    rdfs:label "Metaplastic squamous cell carcinoma" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:399739006 ;
+    skin:hasSnomedCtCode "399739006" .
+
+skin:Ontology a owl:Ontology ;
+    rdfs:label "Skin Morphology Ontology (based on SNOMED CT)" ;
+    dcterms:created "2026-01-04T23:17:24.079750" ;
+    dcterms:description "Ontology of skin morphological structures from SNOMED CT, including normal tissues, abnormal structures, and H&E staining artifacts" .
+
+skin:Panniculitis a owl:Class ;
+    rdfs:label "Panniculitis " ;
+    rdfs:comment "SNOMED CT: disorder" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#InflammationOfSkinAnd/orSubcutaneousTissue>,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:22125009 ;
+    skin:hasSnomedCtCode "22125009" .
+
+skin:PapillarySquamousCellCarcinoma a owl:Class ;
+    rdfs:label "Papillary squamous cell carcinoma" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:39056008 ;
+    skin:hasSnomedCtCode "39056008" .
+
+skin:Perichondrium a owl:Class ;
+    rdfs:label "Perichondrium" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:CartilageStructure,
+        upper:Tissue ;
+    owl:equivalentClass snomed:11881003 ;
+    skin:hasSnomedCtCode "11881003" .
+
+skin:PseudovascularSquamousCellCarcinoma a owl:Class ;
+    rdfs:label "Pseudovascular squamous cell carcinoma" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:733897002 ;
+    skin:hasSnomedCtCode "733897002" .
+
+skin:ReactiveCellularChangesAssociatedWithRadiation a owl:Class ;
+    rdfs:label "Reactive cellular changes associated with radiation " ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:ReactiveCellularChanges,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:53222009 ;
+    skin:hasSnomedCtCode "53222009" .
+
+skin:Scar a owl:Class ;
+    rdfs:label "Scar " ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:AcquiredBodyStructure,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:12402003 ;
+    skin:hasSnomedCtCode "12402003" .
+
+skin:SeborrheicKeratosis a owl:Class ;
+    rdfs:label "Seborrheic keratosis " ;
+    rdfs:comment "SNOMED CT: growth alteration" ;
+    rdfs:subClassOf skin:Hyperkeratosis,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:25499005 ;
+    skin:hasSnomedCtCode "25499005" .
+
+<https://catherinechia.github.io/skinKG/skin#SquamousCellCarcinoma,ClearCellType> a owl:Class ;
+    rdfs:label "Squamous cell carcinoma, clear cell type" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:128635005 ;
+    skin:hasSnomedCtCode "128635005" .
+
+<https://catherinechia.github.io/skinKG/skin#SquamousCellCarcinoma,LargeCell,Nonkeratinizing> a owl:Class ;
+    rdfs:label "Squamous cell carcinoma, large cell, nonkeratinizing" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:45490001 ;
+    skin:hasSnomedCtCode "45490001" .
+
+<https://catherinechia.github.io/skinKG/skin#SquamousCellCarcinoma,Metastatic> a owl:Class ;
+    rdfs:label "Squamous cell carcinoma, metastatic" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:64204000 ;
+    skin:hasSnomedCtCode "64204000" .
+
+<https://catherinechia.github.io/skinKG/skin#SquamousCellCarcinoma,Microinvasive> a owl:Class ;
+    rdfs:label "Squamous cell carcinoma, microinvasive" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:12478003 ;
+    skin:hasSnomedCtCode "12478003" .
+
+<https://catherinechia.github.io/skinKG/skin#SquamousCellCarcinoma,SmallCell,Nonkeratinizing> a owl:Class ;
+    rdfs:label "Squamous cell carcinoma, small cell, nonkeratinizing" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:35718007 ;
+    skin:hasSnomedCtCode "35718007" .
+
+<https://catherinechia.github.io/skinKG/skin#SquamousCellCarcinoma,SpindleCell> a owl:Class ;
+    rdfs:label "Squamous cell carcinoma, spindle cell" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:10288008 ;
+    skin:hasSnomedCtCode "10288008" .
+
+skin:SquamousCellCarcinomaInPost-traumaticSkinLesion a owl:Class ;
+    rdfs:label "Squamous cell carcinoma in post-traumatic skin lesion " ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:399494004 ;
+    skin:hasSnomedCtCode "399494004" .
+
+skin:SquamousCellCarcinomaInSitu a owl:Class ;
+    rdfs:label "Squamous cell carcinoma in situ" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellNeoplasm,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:1162893000 ;
+    skin:hasSnomedCtCode "1162893000" .
+
+skin:SquamousCellCarcinomaWithHornFormation a owl:Class ;
+    rdfs:label "Squamous cell carcinoma with horn formation" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:128633003 ;
+    skin:hasSnomedCtCode "128633003" .
+
+skin:SquamousCellCarcinomaWithOsteoclast-likeGiantCells a owl:Class ;
+    rdfs:label "Squamous cell carcinoma with osteoclast-like giant cells" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:1293181008 ;
+    skin:hasSnomedCtCode "1293181008" .
+
+skin:StructureOfCutaneousGland a owl:Class ;
+    rdfs:label "Structure of cutaneous gland" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:SkinAppendageStructure,
+        upper:Tissue ;
+    owl:equivalentClass snomed:110485007 ;
+    skin:hasSnomedCtCode "110485007" .
+
+skin:SubcutaneousTissueStructure a owl:Class ;
+    rdfs:label "Subcutaneous tissue structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#SkinAnd/orSubcutaneousTissueStructure>,
+        upper:Tissue ;
+    owl:equivalentClass snomed:71966008 ;
+    skin:hasSnomedCtCode "71966008" .
+
+skin:TissueMarkingInk a owl:Class ;
+    rdfs:label "Tissue marking ink " ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:DeviceSubstance,
+        upper:Stain ;
+    owl:equivalentClass snomed:464570005 ;
+    skin:hasSnomedCtCode "464570005" .
+
+skin:VerrucousCarcinoma a owl:Class ;
+    rdfs:label "Verrucous carcinoma" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:89906000 ;
+    skin:hasSnomedCtCode "89906000" .
+
+skin:AcquiredBodyStructure a owl:Class ;
+    rdfs:label "Acquired body structure " ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:AnatomicalOrAcquiredBodyStructure,
+        upper:Tissue ;
+    owl:equivalentClass snomed:280115004 ;
+    skin:hasSnomedCtCode "280115004" .
+
+skin:Air a owl:Class ;
+    rdfs:label "Air" ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:GaseousSubstance,
+        upper:Stain ;
+    owl:equivalentClass snomed:15158005 ;
+    skin:hasSnomedCtCode "15158005" .
+
+skin:AnatomicalStructure a owl:Class ;
+    rdfs:label "Anatomical structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:AnatomicalOrAcquiredBodyStructure,
+        upper:Tissue ;
+    owl:equivalentClass snomed:91723000 ;
+    skin:hasSnomedCtCode "91723000" .
+
+skin:BasalCellNeoplasm a owl:Class ;
+    rdfs:label "Basal cell neoplasm" ;
+    rdfs:comment "SNOMED CT: bcc" ;
+    rdfs:subClassOf skin:EpithelialNeoplasm,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:127570002 ;
+    skin:hasSnomedCtCode "127570002" .
+
+skin:BenignFibrohistiocyticNeoplasm a owl:Class ;
+    rdfs:label "Benign fibrohistiocytic neoplasm" ;
+    rdfs:comment "SNOMED CT: neoplasm benign" ;
+    rdfs:subClassOf skin:BenignFibromatousNeoplasm,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:1187238004 ;
+    skin:hasSnomedCtCode "1187238004" .
+
+skin:BenignFibromatousNeoplasm a owl:Class ;
+    rdfs:label "Benign fibromatous neoplasm" ;
+    rdfs:comment "SNOMED CT: neoplasm benign" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#Neoplasm,Benign>,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:1187134008 ;
+    skin:hasSnomedCtCode "1187134008" .
+
+skin:BenignMelanocyticNeoplasm a owl:Class ;
+    rdfs:label "Benign melanocytic neoplasm" ;
+    rdfs:comment "SNOMED CT: melanoma" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#Neoplasm,Benign>,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:397195004 ;
+    skin:hasSnomedCtCode "397195004" .
+
+<https://catherinechia.github.io/skinKG/skin#BodyStructure,AlteredFromItsOriginalAnatomicalStructure> a owl:Class ;
+    rdfs:label "Body structure, altered from its original anatomical structure " ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:BodyStructure,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:118956008 ;
+    skin:hasSnomedCtCode "118956008" .
+
+skin:BodyTissueStructure a owl:Class ;
+    rdfs:label "Body tissue structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:AnatomicalStructure,
+        upper:Tissue ;
+    owl:equivalentClass snomed:85756007 ;
+    skin:hasSnomedCtCode "85756007" .
+
+skin:CartilageStructure a owl:Class ;
+    rdfs:label "Cartilage structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:ConnectiveTissueStructure,
+        upper:Tissue ;
+    owl:equivalentClass snomed:771314001 ;
+    skin:hasSnomedCtCode "771314001" .
+
+<https://catherinechia.github.io/skinKG/skin#CellularAnd/orSubcellularAbnormality> a owl:Class ;
+    rdfs:label "Cellular AND/OR subcellular abnormality" ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:MorphologicallyAbnormalStructure,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:107673000 ;
+    skin:hasSnomedCtCode "107673000" .
+
+skin:ConnectiveTissueStructure a owl:Class ;
+    rdfs:label "Connective tissue structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:BodyTissueStructure,
+        upper:Tissue ;
+    owl:equivalentClass snomed:21793004 ;
+    skin:hasSnomedCtCode "21793004" .
+
+skin:Device a owl:Class ;
+    rdfs:label "Device" ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:PhysicalObject,
+        upper:Stain ;
+    owl:equivalentClass snomed:49062001 ;
+    skin:hasSnomedCtCode "49062001" .
+
+skin:DeviceSubstance a owl:Class ;
+    rdfs:label "Device substance" ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:Device,
+        upper:Stain ;
+    owl:equivalentClass snomed:707727004 ;
+    skin:hasSnomedCtCode "707727004" .
+
+skin:Disease a owl:Class ;
+    rdfs:label "Disease " ;
+    rdfs:comment "SNOMED CT: disorder" ;
+    rdfs:subClassOf upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:64572001 ;
+    skin:hasSnomedCtCode "64572001" .
+
+<https://catherinechia.github.io/skinKG/skin#DisorderOfSkinAnd/orSubcutaneousTissue> a owl:Class ;
+    rdfs:label "Disorder of skin and/or subcutaneous tissue" ;
+    rdfs:comment "SNOMED CT: disorder" ;
+    rdfs:subClassOf skin:DisorderOfSoftTissue,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:80659006 ;
+    skin:hasSnomedCtCode "80659006" .
+
+skin:DisorderOfSoftTissue a owl:Class ;
+    rdfs:label "Disorder of soft tissue" ;
+    rdfs:comment "SNOMED CT: disorder" ;
+    rdfs:subClassOf skin:ClinicalFinding,
+        skin:Disease,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:19660004 ;
+    skin:hasSnomedCtCode "19660004" .
+
+skin:EvaluationFinding a owl:Class ;
+    rdfs:label "Evaluation finding" ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:ProcedureRelatedFinding,
+        upper:Stain ;
+    owl:equivalentClass snomed:441742003 ;
+    skin:hasSnomedCtCode "441742003" .
+
+<https://catherinechia.github.io/skinKG/skin#FibrosisAnd/orRepairAbnormality> a owl:Class ;
+    rdfs:label "Fibrosis AND/OR repair abnormality" ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:Lesion,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:107682006 ;
+    skin:hasSnomedCtCode "107682006" .
+
+skin:GaseousSubstance a owl:Class ;
+    rdfs:label "Gaseous substance" ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:SubstanceCategorizedByPhysicalState,
+        upper:Stain ;
+    owl:equivalentClass snomed:74947009 ;
+    skin:hasSnomedCtCode "74947009" .
+
+skin:GranulomatousLesion a owl:Class ;
+    rdfs:label "Granulomatous lesion " ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:InflammatoryLesion,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:708040001 ;
+    skin:hasSnomedCtCode "708040001" .
+
+skin:Hair-bearingSkinStructure a owl:Class ;
+    rdfs:label "Hair-bearing skin structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:StructureOfSkinRegion,
+        upper:Tissue ;
+    owl:equivalentClass snomed:373649004 ;
+    skin:hasSnomedCtCode "373649004" .
+
+skin:HistopathologyFinding a owl:Class ;
+    rdfs:label "Histopathology finding" ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:EvaluationFinding,
+        upper:Stain ;
+    owl:equivalentClass snomed:250537006 ;
+    skin:hasSnomedCtCode "250537006" .
+
+skin:InSituMelanocyticMorphology a owl:Class ;
+    rdfs:label "In situ melanocytic morphology" ;
+    rdfs:comment "SNOMED CT: melanoma" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#NevusAnd/orMelanoma>,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:253035009 ;
+    skin:hasSnomedCtCode "253035009" .
+
+skin:InflammatoryLesion a owl:Class ;
+    rdfs:label "Inflammatory lesion" ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:Lesion,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:708039003 ;
+    skin:hasSnomedCtCode "708039003" .
+
+skin:InflammatoryMorphology a owl:Class ;
+    rdfs:label "Inflammatory morphology" ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:MorphologicallyAbnormalStructure,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:409774005 ;
+    skin:hasSnomedCtCode "409774005" .
+
+skin:LooseBody a owl:Class ;
+    rdfs:label "Loose body" ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:MechanicalLesion,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:20456003 ;
+    skin:hasSnomedCtCode "20456003" .
+
+skin:MalignantBasalCellTumor a owl:Class ;
+    rdfs:label "Malignant basal cell tumor" ;
+    rdfs:comment "SNOMED CT: bcc" ;
+    rdfs:subClassOf skin:BasalCellNeoplasm,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:252995000 ;
+    skin:hasSnomedCtCode "252995000" .
+
+skin:MalignantMelanoma a owl:Class ;
+    rdfs:label "Malignant melanoma" ;
+    rdfs:comment "SNOMED CT: melanoma" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#NevusAnd/orMelanoma>,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:1162635006 ;
+    skin:hasSnomedCtCode "1162635006" .
+
+skin:MechanicalLesion a owl:Class ;
+    rdfs:label "Mechanical lesion " ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:Lesion,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:708041002 ;
+    skin:hasSnomedCtCode "708041002" .
+
+<https://catherinechia.github.io/skinKG/skin#NeoplasmAnd/orHamartoma> a owl:Class ;
+    rdfs:label "Neoplasm and/or hamartoma" ;
+    rdfs:comment "SNOMED CT: neoplasm" ;
+    rdfs:subClassOf skin:ProliferativeMass,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:400177003 ;
+    skin:hasSnomedCtCode "400177003" .
+
+skin:PhysicalObject a owl:Class ;
+    rdfs:label "Physical object" ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:SnomedCtConcept,
+        upper:Stain ;
+    owl:equivalentClass snomed:260787004 ;
+    skin:hasSnomedCtCode "260787004" .
+
+skin:ProcedureRelatedFinding a owl:Class ;
+    rdfs:label "Procedure related finding" ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:ClinicalFinding,
+        upper:Stain ;
+    owl:equivalentClass snomed:127325009 ;
+    skin:hasSnomedCtCode "127325009" .
+
+skin:Proliferation a owl:Class ;
+    rdfs:label "Proliferation " ;
+    rdfs:comment "SNOMED CT: proliferation" ;
+    rdfs:subClassOf skin:GrowthAlteration,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:30217000 ;
+    skin:hasSnomedCtCode "30217000" .
+
+skin:ProliferativeMass a owl:Class ;
+    rdfs:label "Proliferative mass" ;
+    rdfs:comment "SNOMED CT: proliferation" ;
+    rdfs:subClassOf skin:Proliferation,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:416939005 ;
+    skin:hasSnomedCtCode "416939005" .
+
+skin:ReactiveCellularChanges a owl:Class ;
+    rdfs:label "Reactive cellular changes" ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#CellularAnd/orSubcellularAbnormality>,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:125513006 ;
+    skin:hasSnomedCtCode "125513006" .
+
+skin:SkinAppendageStructure a owl:Class ;
+    rdfs:label "Skin appendage structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:SkinStructure,
+        upper:Tissue ;
+    owl:equivalentClass snomed:7748002 ;
+    skin:hasSnomedCtCode "7748002" .
+
+<https://catherinechia.github.io/skinKG/skin#SquamousCellCarcinoma,Keratinizing> a owl:Class ;
+    rdfs:label "Squamous cell carcinoma, keratinizing" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellCarcinoma,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:18048008 ;
+    skin:hasSnomedCtCode "18048008" .
+
+skin:StructureOfSkinRegion a owl:Class ;
+    rdfs:label "Structure of skin region " ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:SkinPart,
+        upper:Tissue ;
+    owl:equivalentClass snomed:20795001 ;
+    skin:hasSnomedCtCode "20795001" .
+
+skin:Substance a owl:Class ;
+    rdfs:label "Substance " ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:SnomedCtConcept,
+        upper:Stain ;
+    owl:equivalentClass snomed:105590001 ;
+    skin:hasSnomedCtCode "105590001" .
+
+skin:SubstanceCategorizedByPhysicalState a owl:Class ;
+    rdfs:label "Substance categorized by physical state" ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:Substance,
+        upper:Stain ;
+    owl:equivalentClass snomed:115669006 ;
+    skin:hasSnomedCtCode "115669006" .
+
+skin:AnatomicalOrAcquiredBodyStructure a owl:Class ;
+    rdfs:label "Anatomical or acquired body structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:BodyStructure,
+        upper:Tissue ;
+    owl:equivalentClass snomed:442083009 ;
+    skin:hasSnomedCtCode "442083009" .
+
+skin:BodyStructure a owl:Class ;
+    rdfs:label "Body structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:SnomedCtConcept,
+        upper:Tissue ;
+    owl:equivalentClass snomed:123037004 ;
+    skin:hasSnomedCtCode "123037004" .
+
+skin:ClinicalFinding a owl:Class ;
+    rdfs:label "Clinical finding" ;
+    rdfs:comment "SNOMED CT: artifact" ;
+    rdfs:subClassOf skin:SnomedCtConcept,
+        upper:Stain ;
+    owl:equivalentClass snomed:404684003 ;
+    skin:hasSnomedCtCode "404684003" .
+
+skin:EpithelialNeoplasm a owl:Class ;
+    rdfs:label "Epithelial neoplasm" ;
+    rdfs:comment "SNOMED CT: neoplasm" ;
+    rdfs:subClassOf skin:Neoplasm,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:118285006 ;
+    skin:hasSnomedCtCode "118285006" .
+
+skin:GrowthAlteration a owl:Class ;
+    rdfs:label "Growth alteration " ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:MorphologicallyAbnormalStructure,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:57697001 ;
+    skin:hasSnomedCtCode "57697001" .
+
+skin:Hyperplasia a owl:Class ;
+    rdfs:label "Hyperplasia" ;
+    rdfs:comment "SNOMED CT: growth alteration" ;
+    rdfs:subClassOf skin:GrowthAlteration,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:76197007 ;
+    skin:hasSnomedCtCode "76197007" .
+
+<https://catherinechia.github.io/skinKG/skin#InflammationOfSkinAnd/orSubcutaneousTissue> a owl:Class ;
+    rdfs:label "Inflammation of skin and/or subcutaneous tissue" ;
+    rdfs:comment "SNOMED CT: disorder" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#DisorderOfSkinAnd/orSubcutaneousTissue>,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:363168001 ;
+    skin:hasSnomedCtCode "363168001" .
+
+skin:MalignantSquamousCellNeoplasm a owl:Class ;
+    rdfs:label "Malignant squamous cell neoplasm" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:SquamousCellNeoplasm,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:1255006006 ;
+    skin:hasSnomedCtCode "1255006006" .
+
+<https://catherinechia.github.io/skinKG/skin#Neoplasm,Benign> a owl:Class ;
+    rdfs:label "Neoplasm, benign" ;
+    rdfs:comment "SNOMED CT: neoplasm benign" ;
+    rdfs:subClassOf skin:Neoplasm,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:3898006 ;
+    skin:hasSnomedCtCode "3898006" .
+
+<https://catherinechia.github.io/skinKG/skin#NevusAnd/orMelanoma> a owl:Class ;
+    rdfs:label "Nevus AND/OR melanoma" ;
+    rdfs:comment "SNOMED CT: melanoma" ;
+    rdfs:subClassOf skin:Neoplasm,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:115223002 ;
+    skin:hasSnomedCtCode "115223002" .
+
+skin:PigmentedNevus a owl:Class ;
+    rdfs:label "Pigmented nevus" ;
+    rdfs:comment "SNOMED CT: melanoma" ;
+    rdfs:subClassOf skin:BenignMelanocyticNeoplasm,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:1163403006 ;
+    skin:hasSnomedCtCode "1163403006" .
+
+<https://catherinechia.github.io/skinKG/skin#SkinAnd/orSubcutaneousTissueStructure> a owl:Class ;
+    rdfs:label "Skin and/or subcutaneous tissue structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf upper:Tissue ;
+    owl:equivalentClass snomed:127856007 ;
+    skin:hasSnomedCtCode "127856007" .
+
+skin:SquamousCellNeoplasm a owl:Class ;
+    rdfs:label "Squamous cell neoplasm" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:EpithelialNeoplasm,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:118286007 ;
+    skin:hasSnomedCtCode "118286007" .
+
+skin:Hyperkeratosis a owl:Class ;
+    rdfs:label "Hyperkeratosis " ;
+    rdfs:comment "SNOMED CT: growth alteration" ;
+    rdfs:subClassOf skin:Hyperplasia,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:26996000 ;
+    skin:hasSnomedCtCode "26996000" .
+
+skin:Lesion a owl:Class ;
+    rdfs:label "Lesion" ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf skin:MorphologicallyAbnormalStructure,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:52988006 ;
+    skin:hasSnomedCtCode "52988006" .
+
+skin:Neoplasm a owl:Class ;
+    rdfs:label "Neoplasm " ;
+    rdfs:comment "SNOMED CT: neoplasm" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#NeoplasmAnd/orHamartoma>,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:108369006 ;
+    skin:hasSnomedCtCode "108369006" .
+
+skin:SkinStructure a owl:Class ;
+    rdfs:label "Skin structure" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#SkinAnd/orSubcutaneousTissueStructure>,
+        upper:Tissue ;
+    owl:equivalentClass snomed:39937001 ;
+    skin:hasSnomedCtCode "39937001" .
+
+skin:MorphologicallyAbnormalStructure a owl:Class ;
+    rdfs:label "Morphologically abnormal structure" ;
+    rdfs:comment "SNOMED CT: morphologic abnormality" ;
+    rdfs:subClassOf <https://catherinechia.github.io/skinKG/skin#BodyStructure,AlteredFromItsOriginalAnatomicalStructure>,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:49755003 ;
+    skin:hasSnomedCtCode "49755003" .
+
+skin:SkinPart a owl:Class ;
+    rdfs:label "Skin part" ;
+    rdfs:comment "SNOMED CT: body structure" ;
+    rdfs:subClassOf skin:SkinStructure,
+        upper:Tissue ;
+    owl:equivalentClass snomed:119181002 ;
+    skin:hasSnomedCtCode "119181002" .
+
+skin:SnomedCtConcept a owl:Class ;
+    rdfs:label "SNOMED CT Concept" ;
+    rdfs:comment "SNOMED CT: SNOMED RT+CTV3" ;
+    rdfs:subClassOf upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:138875005 ;
+    skin:hasSnomedCtCode "138875005" .
+
+skin:SquamousCellCarcinoma a owl:Class ;
+    rdfs:label "Squamous cell carcinoma" ;
+    rdfs:comment "SNOMED CT: cscc" ;
+    rdfs:subClassOf skin:MalignantSquamousCellNeoplasm,
+        upper:HistopathologicalEntity ;
+    owl:equivalentClass snomed:1162767002 ;
+    skin:hasSnomedCtCode "1162767002" .
+

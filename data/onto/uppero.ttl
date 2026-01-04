@@ -1,0 +1,134 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix upper: <https://catherinechia.github.io/skinKG/upper#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+upper:Ontology a owl:Ontology ;
+    rdfs:label "Shared Upper Ontology for skinKG" ;
+    dcterms:created "2026-01-04T23:16:19.385435" .
+
+upper:Tissue a owl:Class ;
+    rdfs:label "Tissue" ;
+    rdfs:comment "A tissue type or structure" .
+
+upper:annotatedWith a owl:ObjectProperty ;
+    rdfs:label "annotated with" ;
+    rdfs:domain upper:Annotation ;
+    rdfs:range upper:HistopathologicalEntity .
+
+upper:derivedFrom a owl:ObjectProperty ;
+    rdfs:label "derived from" ;
+    rdfs:domain upper:FeatureVector ;
+    rdfs:range upper:Patch .
+
+upper:encodedWith a owl:ObjectProperty ;
+    rdfs:label "encoded with" ;
+    rdfs:domain upper:FeatureVector ;
+    rdfs:range upper:FeatureEncoder .
+
+upper:extractedFrom a owl:ObjectProperty ;
+    rdfs:label "extracted from" ;
+    rdfs:domain upper:Patch ;
+    rdfs:range upper:WholeSlideImage .
+
+upper:hasCoordinate a owl:DatatypeProperty ;
+    rdfs:label "has coordinate" ;
+    rdfs:range xsd:string .
+
+upper:hasCoordinateSystem a owl:ObjectProperty ;
+    rdfs:label "has coordinate system" ;
+    rdfs:domain upper:DigitalImage ;
+    rdfs:range upper:CoordinateSystem .
+
+upper:hasFeature a owl:ObjectProperty ;
+    rdfs:label "has feature" ;
+    rdfs:domain upper:Patch ;
+    rdfs:range upper:FeatureVector .
+
+upper:hasFormat a owl:DatatypeProperty ;
+    rdfs:label "has file format" ;
+    rdfs:range xsd:string .
+
+upper:hasIdentifier a owl:DatatypeProperty ;
+    rdfs:label "has identifier" ;
+    rdfs:range xsd:string .
+
+upper:hasImageAnnotation a owl:ObjectProperty ;
+    rdfs:label "has image annotation" ;
+    rdfs:domain upper:WholeSlideImage ;
+    rdfs:range upper:Annotation .
+
+upper:hasPatchAnnotation a owl:ObjectProperty ;
+    rdfs:label "has patch annotation" ;
+    rdfs:domain upper:Patch ;
+    rdfs:range upper:Annotation .
+
+upper:hasPath a owl:DatatypeProperty ;
+    rdfs:label "has file path" ;
+    rdfs:range xsd:string .
+
+upper:hasResolution a owl:DatatypeProperty ;
+    rdfs:label "has resolution (μm/pixel)" ;
+    rdfs:range xsd:float .
+
+upper:hasSize a owl:DatatypeProperty ;
+    rdfs:label "has size" ;
+    rdfs:range xsd:integer .
+
+upper:hasSpatialRegion a owl:ObjectProperty ;
+    rdfs:label "has spatial region" ;
+    rdfs:domain upper:DigitalImage ;
+    rdfs:range upper:SpatialRegion .
+
+upper:hasTimestamp a owl:DatatypeProperty ;
+    rdfs:label "has timestamp" ;
+    rdfs:range xsd:dateTime .
+
+upper:usesStain a owl:ObjectProperty ;
+    rdfs:label "uses stain" ;
+    rdfs:domain upper:WholeSlideImage ;
+    rdfs:range upper:Stain .
+
+upper:CoordinateSystem a owl:Class ;
+    rdfs:label "CoordinateSystem" ;
+    rdfs:comment "Coordinate reference system for spatial data" .
+
+upper:FeatureEncoder a owl:Class ;
+    rdfs:label "FeatureEncoder" ;
+    rdfs:comment "Feature extraction method" .
+
+upper:HistopathologicalEntity a owl:Class ;
+    rdfs:label "HistopathologicalEntity" ;
+    rdfs:comment "Domain-specific histopathological entity" .
+
+upper:SpatialRegion a owl:Class ;
+    rdfs:label "SpatialRegion" ;
+    rdfs:comment "A spatial region within an image. May consist of multiple patches or pixels" .
+
+upper:Stain a owl:Class ;
+    rdfs:label "Stain" ;
+    rdfs:comment "Staining method applied to tissue" .
+
+upper:Annotation a owl:Class ;
+    rdfs:label "Annotation" ;
+    rdfs:comment "An annotation on an image or region" .
+
+upper:FeatureVector a owl:Class ;
+    rdfs:label "FeatureVector" ;
+    rdfs:comment "A computed feature vector/embedding" .
+
+upper:WholeSlideImage a owl:Class ;
+    rdfs:label "WholeSlideImage" ;
+    rdfs:comment "A whole slide image in TIF format" ;
+    rdfs:subClassOf upper:DigitalImage .
+
+upper:DigitalImage a owl:Class ;
+    rdfs:label "DigitalImage" ;
+    rdfs:comment "A digital image (WSI or patch)" .
+
+upper:Patch a owl:Class ;
+    rdfs:label "Patch" ;
+    rdfs:comment "A patch extracted from a whole slide image" ;
+    rdfs:subClassOf upper:DigitalImage .
+

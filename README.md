@@ -1,6 +1,6 @@
 ## Project Title
 
-Personal hackathon - skin knowledge graph
+Personal hackathon - skin knowledge graph with one example application
 
 ## Description
 
@@ -12,15 +12,81 @@ This repository stores and showcases a knowledge graph of skin H&E images, and i
 3. Level of formality: light weight taxonomy based on SNOMED CT 
 
 ### Core ontology elements
+#### Upper Ontology Classes
+```
+owl:Thing
+├── DigitalImage
+│   ├── WholeSlideImage
+│   └── Patch
+├── SpatialRegion
+├── Annotation
+├── FeatureVector
+├── Tissue
+├── HistopathologicalEntity
+├── Stain
+├── CoordinateSystem
+└── ImageEncoding
+```
+
+#### WSI Ontology Classes
 
 ```
-Classes: 
-
+WholeSlideImage (subClassOf: DigitalImage)
+  ├── Slide
+  ├── StainingMethod
+  ├── ScanResolution
+  ├── SlideDirectory
+  └── SlideLabel
 ```
 
-![alt text](data/skin_ontology_graph.png)
-![alt text](data/skin_ontology_graph_networkx.png)
-![alt text](data/ontology_wsi_graph.png)
+#### Patch Ontology Classes
+
+```
+Patch (subClassOf: DigitalImage)
+  ├── PatchCoordinates
+  ├── PatchResolution
+  ├── PatchSize
+  ├── PatchLabel
+  ├── Protocol (subClassOf: prov:Plan)
+  └── ExtractionMethod (subClassOf: prov:Agent)
+```
+
+#### Feature Ontology Classes
+
+```
+FeatureVector (subClassOf: DigitalImage)
+  ├── Encoder (subClassOf: prov:Agent)
+  ├── EncoderType
+  ├── FeatureStore
+  ├── Protocol (subClassOf: prov:Plan)
+  └── EmbeddingMetadata
+```
+
+#### Annotation Ontology Classes
+
+```
+Annotation (subClassOf: upper:Annotation)
+  ├── SlideAnnotation
+  ├── PatchAnnotation
+  ├── PixelAnnotation
+  ├── TissueRegion (instances: epidermis, dermis, ...)
+  ├── AnnotationMask
+  ├── AnnotationSoftware (subClassOf: prov:Agent)
+  └── Protocol (subClassOf: prov:Plan)
+```
+
+#### Skin Morphology Classes (from SNOMED CT)
+
+```
+skin:* (all classes from snomed_ct_codes.csv)
+  ├── Hierarchical relationships maintained
+  └── Linked to SNOMED CT URIs (snomed:CODE)
+```
+
+### Visualization: WSI Ontology
+![alt text](data/fig/graph_wsio.png)
+### Visualization: Patch Ontology
+![alt text](data/fig/graph_po.png)
 
 
 ### Dependencies
@@ -35,10 +101,11 @@ Classes:
 * UNI - Feature extractor. Vector length 1024
 * Virchow2 - Feature extractor. Vector length 1280 (CLS-only), 2560 (CLS + patch tokens)
 
+##### Visualization
+* https://github.com/RDFPlaygroundProject/RDFPlayground; https://rdfplayground.dcc.uchile.cl/
+
 ### Dependencies considered
 * Owlready2 - https://owlready2.readthedocs.io/en/v0.49/
-
-
 
 ## License
 
